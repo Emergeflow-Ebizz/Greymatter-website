@@ -1,0 +1,3 @@
+# Environment files stay local, never in git
+.env
+.env.*
