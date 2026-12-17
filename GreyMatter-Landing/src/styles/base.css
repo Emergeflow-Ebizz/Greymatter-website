@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+/* Grey Matter landing page: EmergeFlow design tokens, shared with the web app's look. */
+:root {
+  --primary: #0D519B;
+  --primary-hover: #0A4280;
+  --primary-mid: #2A78C2;
+  --navy-ink: #083464;
+  --blue-50: #EAF2FB;
+  --blue-200: #CCDDF1;
+  --accent: #78B833;
+  --green-ink: #5F9226;
+  --green-dark: #496F1D;
+  --green-50: #F1F8E7;
+  --green-100: #DFEEC4;
+  --green-200: #C0DD8E;
+  --ink: #111928;
+  --ink-2: #2F3D52;
+  --ink-3: #44546A;
+  --muted: #5D6E84;
+  --subtle: #8896A8;
+  --line-strong: #B0BBC9;
+  --line-input: #D2DAE3;
+  --line: #E8ECF1;
+  --divider: #F4F6F8;
+  --canvas: #FAFBFC;
+  --white: #FFFFFF;
+  --page: #EEF1F5;
+  --danger: #D7373F;
+  --error-bg: #FCEAEB;
+  --error-ink: #8C1F26;
+  --warn: #E0A012;
+  --warn-bg: #FFF6E0;
+  --warn-ink: #7A5605;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --display: 'Sora', system-ui, sans-serif;
+  --body: 'Manrope', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--white); font-family: var(--body); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+input, button { font-family: var(--body); }
