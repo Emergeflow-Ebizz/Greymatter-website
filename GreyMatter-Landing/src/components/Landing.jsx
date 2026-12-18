@@ -37,7 +37,7 @@ const clamp = (v, lo = 0, hi = 1) => Math.min(hi, Math.max(lo, v));
 // One real slide of a template, as the app draws it.
 function Slide({ layout, index = 0 }) {
   const slides = sampleSlides(layout);
-  return <TemplateSlide layout={layout} slide={slides[index]} index={index} count={slides.length} kit={{ primary: '#0D519B', accent: '#0E9F9A' }} />;
+  return <TemplateSlide layout={layout} slide={slides[index]} index={index} count={slides.length} kit={{ primary: '#2F4B61', accent: '#5A92A1' }} />;
 }
 
 // Elements marked data-reveal fade and rise in once they scroll into view; data-count

@@ -56,7 +56,7 @@ h1.tpl-edit, h2.tpl-edit, p.tpl-edit { display: block; }
 .tpl-pic-btn { cursor: pointer; font: inherit; color: inherit; }
 .tpl-pic-hint {
   position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%); padding: 4px 9px; border-radius: 999px;
-  background: rgba(17, 25, 40, .78); color: #fff; font: 600 10px/1.2 system-ui, sans-serif; white-space: nowrap; opacity: 0; transition: opacity .15s;
+  background: rgba(17, 25, 40, .78); color: #fff; font: 600 10px/1.2 'Poppins', sans-serif; white-space: nowrap; opacity: 0; transition: opacity .15s;
 }
 .tpl-pic-btn:hover .tpl-pic-hint, .tpl-pic-btn:focus-visible .tpl-pic-hint { opacity: 1; }
 .tpl-pic-btn:focus-visible { outline: 3px solid #3D8BFF; outline-offset: 2px; }
@@ -338,7 +338,7 @@ h1.tpl-edit, h2.tpl-edit, p.tpl-edit { display: block; }
 }
 .el-toolbar {
   position: absolute; z-index: 6; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; max-width: 300px; padding: 4px;
-  border-radius: 9px; background: #111928; box-shadow: 0 6px 18px rgba(17, 25, 40, .3); font: 600 11px/1 'Manrope', system-ui, sans-serif;
+  border-radius: 9px; background: #111928; box-shadow: 0 6px 18px rgba(17, 25, 40, .3); font: 600 11px/1 'Poppins', sans-serif;
 }
 .el-toolbar button {
   height: 26px; min-width: 26px; padding: 0 7px; border: 0; border-radius: 6px; background: rgba(255, 255, 255, .12);
@@ -352,7 +352,7 @@ h1.tpl-edit, h2.tpl-edit, p.tpl-edit { display: block; }
 .el-font { height: 26px; max-width: 132px; padding: 0 4px; border: 0; border-radius: 6px; background: rgba(255, 255, 255, .12); color: #fff; font: inherit; cursor: pointer; }
 .el-font option { color: #111928; }
 .el-size { min-width: 22px; text-align: center; color: #fff; }
-.el-text { flex: 1 0 100%; height: 28px; padding: 0 8px; border: 0; border-radius: 6px; font: 500 12px 'Manrope', system-ui, sans-serif; }
+.el-text { flex: 1 0 100%; height: 28px; padding: 0 8px; border: 0; border-radius: 6px; font: 500 12px 'Poppins', sans-serif; }
 
 /* The closing slide every carousel ends on (ClosingSlide): the doctor's contact card and a
    call to action, in the carousel's own colours and fonts. 540x675 canvas pixels. */

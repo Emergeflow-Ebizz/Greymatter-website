@@ -1,31 +1,40 @@
 @import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+/* Poppins is the site's font. Sora and Manrope above stay for the sample slides. */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&display=swap');
 
-/* Grey Matter landing page: EmergeFlow design tokens, shared with the web app's look. */
+/* Grey Matter landing page: same palette and tokens as the web app. Midnight #151A2D (ink, dark
+   panels), Slate #2F4B61 (primary actions), Teal #5A92A1 (accents; text only as --teal-ink),
+   Mint #CFEBDF (highlights). */
 :root {
-  --primary: #0D519B;
-  --primary-hover: #0A4280;
-  --primary-mid: #2A78C2;
-  --navy-ink: #083464;
-  --blue-50: #EAF2FB;
-  --blue-200: #CCDDF1;
-  --accent: #78B833;
-  --green-ink: #5F9226;
-  --green-dark: #496F1D;
-  --green-50: #F1F8E7;
-  --green-100: #DFEEC4;
-  --green-200: #C0DD8E;
-  --ink: #111928;
-  --ink-2: #2F3D52;
-  --ink-3: #44546A;
-  --muted: #5D6E84;
-  --subtle: #8896A8;
-  --line-strong: #B0BBC9;
-  --line-input: #D2DAE3;
-  --line: #E8ECF1;
-  --divider: #F4F6F8;
-  --canvas: #FAFBFC;
+  --midnight: #151A2D;
+  --slate: #2F4B61;
+  --teal: #5A92A1;
+  --teal-ink: #3E7584;
+  --mint: #CFEBDF;
+  --primary: #2F4B61;
+  --primary-hover: #243B4D;
+  --primary-mid: #5A92A1;
+  --navy-ink: #1C3044;
+  --blue-50: #E8F3EF;
+  --blue-200: #C4DFD6;
+  --accent: #5A92A1;
+  --green-ink: #2C7A5F;
+  --green-dark: #1F5C47;
+  --green-50: #EAF6F0;
+  --green-100: #CFEBDF;
+  --green-200: #A8D8C3;
+  --ink: #151A2D;
+  --ink-2: #2A3447;
+  --ink-3: #435163;
+  --muted: #5B6879;
+  --subtle: #8793A2;
+  --line-strong: #AFBAC5;
+  --line-input: #D0D9DF;
+  --line: #E4EAED;
+  --divider: #F1F5F5;
+  --canvas: #F7FAF9;
   --white: #FFFFFF;
-  --page: #EEF1F5;
+  --page: #EDF3F2;
   --danger: #D7373F;
   --error-bg: #FCEAEB;
   --error-ink: #8C1F26;
@@ -33,10 +42,18 @@
   --warn-bg: #FFF6E0;
   --warn-ink: #7A5605;
   --ease: cubic-bezier(.22, 1, .36, 1);
-  --display: 'Sora', system-ui, sans-serif;
-  --body: 'Manrope', system-ui, sans-serif;
+  --display: 'Poppins', sans-serif;
+  --body: 'Poppins', sans-serif;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { background: var(--white); font-family: var(--body); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 input, button { font-family: var(--body); }
+
+/* The sample slides are posts, not the site: they keep their own fonts. */
+.tpl-frame {
+  --display: 'Sora', system-ui, sans-serif;
+  --body: 'Manrope', system-ui, sans-serif;
+  font-family: var(--body);
+}
+.tpl-pic-btn { font-family: inherit; }

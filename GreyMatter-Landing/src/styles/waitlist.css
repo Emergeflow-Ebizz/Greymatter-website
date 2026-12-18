@@ -7,7 +7,7 @@
   transition: border-color .18s var(--ease), box-shadow .18s var(--ease);
 }
 .wl-input::placeholder { color: var(--muted); }
-.wl-input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(42, 120, 194, .3); }
+.wl-input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(90, 146, 161, .3); }
 .wl-input[aria-invalid='true'] { border-color: var(--danger); }
 .wl .lp-btn:disabled { opacity: .7; cursor: default; }
 .wl-note { margin: 10px 2px 0; font: 500 14px/1.5 var(--body); color: var(--muted); }
