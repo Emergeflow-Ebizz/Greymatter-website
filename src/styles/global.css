@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+/* Poppins is the site's font. Sora and Manrope above stay for the slides and sample posts. */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  background: #EDF3F2;
+  font-family: 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+a {
+  color: #2F4B61;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+input,
+select,
+textarea,
+button {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D0D9DF;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #AFBAC5;
+}
+
+/* Slides are the doctor's posts, not the site: they keep their own fonts (Sora and
+   Manrope, or the typeface chosen in the studio), matching what the export draws. */
+.slide-canvas,
+.tpl-frame {
+  --display: 'Sora', system-ui, sans-serif;
+  --body: 'Manrope', system-ui, sans-serif;
+  font-family: var(--body);
+}
+/* A template's picture button is part of the slide: it keeps the template's font. */
+.tpl-pic-btn { font-family: inherit; }
+/* The toolbar over a selected element belongs to the site, not the slide. */
+.el-toolbar {
+  --display: 'Poppins', sans-serif;
+  --body: 'Poppins', sans-serif;
+  font-family: var(--body);
+}
